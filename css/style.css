@@ -396,3 +396,63 @@ p {
   font-size: 0.85rem;
   margin-bottom: 0;
 }
+
+/* RESPONSIF (Tablet & HP) */
+@media (max-width: 768px) {
+  /* Ubah grid 2 & 3 kolom menjadi 1 kolom ke bawah */
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tampilkan tombol hamburger di HP/Tablet */
+  .navbar {
+    border-radius: 20px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .menu {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.3s ease,
+      opacity 0.3s ease,
+      padding-top 0.3s ease;
+  }
+
+  /* Saat checkbox dicentang, menu terbuka */
+  .toggle-menu:checked ~ .menu {
+    max-height: 300px;
+    opacity: 1;
+    padding-top: 14px;
+    margin-top: 10px;
+    border-top: 1px solid var(--garis-tipis);
+  }
+
+  /* Ubah garis hamburger menjadi silang (X) */
+  .toggle-menu:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .toggle-menu:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .toggle-menu:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .hero-img {
+    height: 240px;
+  }
+
+  .footer {
+    border-radius: 16px;
+  }
+}
