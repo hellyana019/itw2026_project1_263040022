@@ -1,0 +1,148 @@
+:root {
+  --bg-gelap: #0d0809;
+  --bg-kartu: #161011;
+  --bg-kotak: #211517;
+  --warna-marun: #4a151b;
+  --warna-krem: #e8d5c8;
+  --teks-utama: #f2e6de;
+  --teks-redup: #b09e96;
+  --garis-tipis: rgba(232, 213, 200, 0.15);
+  --font-utama: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-utama);
+  background-color: var(--bg-gelap);
+  color: var(--teks-utama);
+  line-height: 26px;
+  padding: 16px;
+}
+
+/* Bikin layoutnya stay di tengah & rapi */
+.navbar,
+main,
+.footer {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*KOMPONEN KARTU & TEKS BIAR ON POINT*/
+.card {
+  background-color: var(--bg-kartu);
+  border: 1px solid var(--garis-tipis);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 24px;
+  scroll-margin-top: 80px;
+}
+
+.card-accent {
+  background: linear-gradient(160deg, var(--warna-marun), #240a0d);
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--warna-marun);
+  border: 1px solid var(--garis-tipis);
+  color: var(--warna-krem);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--warna-krem);
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+p {
+  color: var(--teks-redup);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  margin-bottom: 18px;
+}
+
+/* Tombol */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--warna-krem);
+  color: var(--bg-gelap);
+  border: 1px solid var(--warna-krem);
+}
+
+.btn-primary:hover {
+  background-color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--warna-krem);
+  border: 1px solid var(--warna-krem);
+}
+
+.btn-outline:hover {
+  background-color: rgba(232, 213, 200, 0.15);
+}
+
+/* LAYOUT GRID */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
