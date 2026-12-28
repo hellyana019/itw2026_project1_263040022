@@ -276,3 +276,33 @@ p {
   justify-content: space-between;
   flex: 1;
 }
+
+/* JOURNEY & GOALS*/
+.step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-item {
+  background-color: var(--bg-kotak);
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.step-number {
+  background-color: var(--warna-krem);
+  color: var(--bg-gelap);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.step-item p {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
