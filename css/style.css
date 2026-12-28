@@ -306,3 +306,12 @@ p {
   margin-bottom: 0;
   font-size: 0.88rem;
 }
+
+.goals-list {
+  padding-left: 20px;
+  color: var(--teks-redup);
+}
+
+.goals-list li {
+  margin-bottom: 10px;
+}
