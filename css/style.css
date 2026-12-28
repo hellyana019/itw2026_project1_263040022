@@ -381,3 +381,18 @@ p {
   gap: 12px;
   flex-wrap: wrap;
 }
+
+/* FOOTER */
+.footer {
+  background-color: #260b0f;
+  border: 1px solid var(--garis-tipis);
+  border-radius: 50px;
+  padding: 14px 20px;
+  text-align: center;
+}
+
+.footer p {
+  color: var(--warna-krem);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
