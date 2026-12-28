@@ -315,3 +315,69 @@ p {
 .goals-list li {
   margin-bottom: 10px;
 }
+
+/* CONTACT */
+.contact-section {
+  text-align: center;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 3px solid var(--warna-krem);
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.form-kontak {
+  max-width: 500px;
+  margin: 0 auto 24px;
+  background-color: var(--bg-kartu);
+  padding: 20px;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--warna-krem);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--garis-tipis);
+  background-color: var(--bg-kotak);
+  color: var(--teks-utama);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--warna-krem);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.sosmed-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
