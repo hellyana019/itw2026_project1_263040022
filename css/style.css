@@ -4,6 +4,7 @@
   --bg-kotak: #211517;
   --bg-navbar: #260b0f;
   --warna-marun: #4a151b;
+  --warna-marun-banget: #240a0d;
   --warna-krem: #e8d5c8;
   --teks-utama: #f2e6de;
   --teks-redup: #b09e96;
@@ -71,8 +72,8 @@ main,
 }
 
 .logo {
-  font-size: 1.1rem;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: bold;
   color: var(--warna-krem);
   text-decoration: none;
 }
@@ -85,13 +86,13 @@ main,
 .menu a {
   color: var(--teks-utama);
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 14px;
   font-weight: 600;
   transition: color 0.25s ease;
 }
 
 .menu a:hover {
-  color: var(--warna-krem);
+  color: var(--warna-marun);
 }
 
 .toggle-menu {
@@ -125,7 +126,11 @@ main,
 }
 
 .card-accent {
-  background: linear-gradient(160deg, var(--warna-marun), #240a0d);
+  background: linear-gradient(
+    160deg,
+    var(--warna-marun),
+    var(--warna-marun-banget)
+  );
 }
 
 .tag {
@@ -133,7 +138,7 @@ main,
   background-color: var(--warna-marun);
   border: 1px solid var(--garis-tipis);
   color: var(--warna-krem);
-  font-size: 0.8rem;
+  font-size: 12px;
   font-weight: 600;
   padding: 4px 14px;
   border-radius: 50px;
@@ -148,16 +153,16 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-size: 30px;
 }
 
 h2 {
-  font-size: 1.4rem;
+  font-size: 22px;
 }
 
 p {
   color: var(--teks-redup);
-  font-size: 0.95rem;
+  font-size: 15px;
   margin-bottom: 12px;
 }
 
@@ -177,14 +182,11 @@ p {
   display: inline-block;
   padding: 10px 20px;
   border-radius: 10px;
-  font-size: 0.9rem;
+  font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition:
-    background-color 0.25s ease,
-    color 0.25s ease,
-    transform 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .btn:hover {
@@ -202,7 +204,7 @@ p {
 }
 
 .btn-outline {
-  background-color: transparent;
+  background-color: var(--bg-kartu);
   color: var(--warna-krem);
   border: 1px solid var(--warna-krem);
 }
@@ -216,7 +218,7 @@ p {
   width: 100%;
   height: 340px;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center;
   border-radius: 16px;
   margin-bottom: 20px;
   display: block;
@@ -240,7 +242,7 @@ p {
   width: 100%;
   height: 220px;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center;
   border-radius: 16px;
   margin-bottom: 16px;
   display: block;
@@ -262,7 +264,7 @@ p {
 
 .edu-item span {
   display: block;
-  font-size: 0.78rem;
+  font-size: 12px;
   color: var(--teks-redup);
 }
 
@@ -273,8 +275,8 @@ p {
 }
 
 .motto span {
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-size: 12px;
+  font-weight: bold;
   color: var(--warna-krem);
 }
 
@@ -303,6 +305,7 @@ p {
 
 .skill-box:hover {
   border-color: var(--warna-krem);
+  transform: translateY(4px);
 }
 
 /* PROJECTS */
@@ -310,7 +313,6 @@ p {
   background-color: var(--bg-kotak);
   border: 1px solid var(--garis-tipis);
   border-radius: 16px;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
   transition:
@@ -321,13 +323,6 @@ p {
 .project-card:hover {
   transform: translateY(-4px);
   border-color: var(--warna-krem);
-}
-
-.project-card img {
-  width: 100%;
-  height: 160px;
-  object-fit: cover;
-  display: block;
 }
 
 .project-info {
@@ -358,14 +353,14 @@ p {
   background-color: var(--warna-krem);
   color: var(--bg-gelap);
   font-weight: 700;
-  font-size: 0.8rem;
+  font-size: 13px;
   padding: 4px 8px;
   border-radius: 6px;
 }
 
 .step-item p {
   margin-bottom: 0;
-  font-size: 0.88rem;
+  font-size: 14px;
 }
 
 .goals-list {
@@ -408,7 +403,7 @@ p {
 
 .form-group label {
   display: block;
-  font-size: 0.88rem;
+  font-size: 14px;
   font-weight: 600;
   color: var(--warna-krem);
   margin-bottom: 6px;
@@ -422,8 +417,8 @@ p {
   border: 1px solid var(--garis-tipis);
   background-color: var(--bg-kotak);
   color: var(--teks-utama);
-  font-family: inherit;
-  font-size: 0.92rem;
+  font-family: var(--font-utama);
+  font-size: 15px;
 }
 
 .form-group input:focus,
@@ -454,7 +449,7 @@ p {
 
 .footer p {
   color: var(--warna-krem);
-  font-size: 0.85rem;
+  font-size: 14px;
   margin-bottom: 0;
 }
 
